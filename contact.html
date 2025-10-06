@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./bag.css">
+</head>
+<body>
+     <div class="navbar">
+    <a href="./home.html">HOME</a>
+    <a href="./about.html">ABOUT</a>
+    <a href="./contact.html">CONTACT</a>
+    </div>
+     </div>
+    <center>
+       
+            <br><br>
+    <h1>CONTACT FORM</h1> 
+    
+
+<br> 
+    <form>
+<label for="">
+     NAME:
+    <input type="text" name="name" id="name" >
+</label>
+<br><br>
+
+
+
+<label for="">
+    CONTACT:
+    <input type="number" name="contact" id="contact">
+</label>
+<br><br>
+<label for="">
+     EMAIL:
+    <input type="email" name="email" id="email">
+</label>
+<br><br>
+<label for="">
+   BANK-ACCOUNT:
+   <input type="number" name="bankaccount" id="bankaccount">
+</label>
+<br><br>
+
+         <input type="button" value="SUBMIT" class="submit" onclick="submitbutton()">
+
+    
+
+    </form>
+    <br><br><br><br>
+    
+    <div class="map">
+        <h1 class="mapheading">LOCATION</h1>
+        <br><br>
+<iframe src="https://www.google.com/maps/embed?pb=!1m12!1m8!1m3!1d327513.4155062417!2d66.95778440164115!3d24.913456181364747!3m2!1i1024!2i768!4f13.1!2m1!1sfurniture%20brand%20location!5e0!3m2!1sen!2s!4v1752824569560!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+    </center>
+    </div>
+    <script>
+     function submitbutton(){
+        let name = document.getElementById("name").value;
+        let contact  = document.getElementById("contact").value;
+        let email = document.getElementById("email").value;
+        let bankaccount = document.getElementById("bankaccount").value;
+         if(name == "rabisa" && contact == "123456789" && email ==  "rabisa@gmail.com" && bankaccount == "56789"){
+         alert("THANKYOU FOR ENROLLING");
+     
+         }
+         else {
+            alert("failed");
+         }
+     }
+ 
+      
+</script>
+
+     <div class="footer">
+        <p>2022 stylish, inc. all rights reserved, <span style="color: darkcyan;">UK brand</span></p>
+
+    </div>
+
+
+</body>
+</html>
